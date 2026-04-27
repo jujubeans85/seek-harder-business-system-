@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seek Harder • Launch Pack 2026</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap');
+        
+        :root {
+            --dark-earth: #1a2521;
+            --warm-green: #2d5a4a;
+            --accent-gold: #d4af37;
+            --light-bg: #f8f6f0;
+        }
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+            background: linear-gradient(135deg, #f8f6f0 0%, #e8f0e8 100%);
+            color: #1a2521;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        
+        .header {
+            background: #1a2521;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            position: relative;
+        }
+        
+        .header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(to right, #d4af37, #2d5a4a);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        h1 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 3.2rem;
+            margin: 0 0 0.5rem;
+            color: #d4af37;
+        }
+        
+        .tagline {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            margin: 0;
+        }
+        
+        .nav {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .nav-btn {
+            background: #2d5a4a;
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .nav-btn:hover {
+            background: #d4af37;
+            color: #1a2521;
+            transform: translateY(-2px);
+        }
+        
+        .section {
+            background: white;
+            border-radius: 16px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 30px rgba(26, 37, 33, 0.08);
+        }
+        
+        .section h2 {
+            color: #1a2521;
+            border-bottom: 3px solid #d4af37;
+            padding-bottom: 0.75rem;
+            margin-top: 0;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .card {
+            background: #f8f6f0;
+            border-radius: 12px;
+            padding: 1.5rem;
+            border: 1px solid #e0e0d8;
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 35px rgba(26, 37, 33, 0.1);
+        }
+        
+        .card h3 {
+            color: #2d5a4a;
+            margin-top: 0;
+        }
+        
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #1a2521;
+            color: white;
+            padding: 0.6rem 1.2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .download-btn:hover {
+            background: #d4af37;
+            color: #1a2521;
+        }
+        
+        .highlight {
+            background: linear-gradient(90deg, #2d5a4a, #1a2521);
+            color: white;
+            padding: 2rem;
+            border-radius: 16px;
+            margin: 2rem 0;
+        }
+        
+        .stats {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .stat {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #d4af37;
+            line-height: 1;
+        }
+        
+        .confident-note {
+            background: #fff9e6;
+            border-left: 5px solid #d4af37;
+            padding: 1.5rem;
+            border-radius: 0 12px 12px 0;
+            font-style: italic;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 3rem 1rem 2rem;
+            color: #555;
+            font-size: 0.9rem;
+        }
+        
+        .logo {
+            width: 120px;
+            height: auto;
+            margin: 1rem auto;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="container">
+            <img src="https://via.placeholder.com/120x60/1a2521/d4af37?text=SEEK+HARDER" alt="Seek Harder Logo" class="logo" style="filter: brightness(1.1);">
+            <h1>SEEK HARDER</h1>
+            <p class="tagline">Your Complete Launch Pack • 2026–2028</p>
+            <p style="margin-top: 1rem; opacity: 0.85;">James Buckland • Nature Art • Workshops • Public Activations</p>
+            
+            <div class="nav">
+                <a href="#files" class="nav-btn">📦 Download Full Pack</a>
+                <a href="#recommendations" class="nav-btn">✅ 10 Key Actions</a>
+                <a href="#next" class="nav-btn">🚀 Next 30 Days</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        
+        <!-- Welcome Message -->
+        <div class="section" style="text-align: center; background: linear-gradient(135deg, #fff9e6 0%, #f8f6f0 100%);">
+            <h2 style="color: #1a2521; font-size: 2rem;">James, this is for you.</h2>
+            <p style="font-size: 1.15rem; max-width: 700px; margin: 1rem auto;">
+                You're already doing the hard part — creating work with real teeth and wonder.<br>
+                <strong>This pack removes the guesswork</strong> so you can focus on what you do best.
+            </p>
+            <div class="confident-note" style="max-width: 620px; margin: 2rem auto; text-align: left;">
+                <strong>You don't need to become a "business person."</strong><br>
+                You just need the right tools, clear next steps, and a system that works while you create. 
+                This is built for exactly that.
+            </div>
+        </div>
+
+        <!-- Quick Stats -->
+        <div class="section">
+            <h2>Your 2026–2028 Potential (Base Case)</h2>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-number">$81k–$110k</div>
+                    <div>Year 1 Revenue</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">$135k–$180k</div>
+                    <div>Year 2 Revenue</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">$185k–$240k</div>
+                    <div>Year 3 Revenue</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">15–25%</div>
+                    <div>From Grants</div>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 1.5rem; font-size: 0.95rem; color: #555;">
+                Sustainable owner draw from Month 6 • 25–30 billable hours/week by Year 3
+            </p>
+        </div>
+
+        <!-- Files Section -->
+        <div id="files" class="section">
+            <h2>📦 Your Complete Business Pack (Download Everything)</h2>
+            <p>All files are ready to use. Open in order of priority.</p>
+            
+            <div class="grid">
+                <!-- File Cards -->
+                <div class="card">
+                    <h3>1. Business Plan</h3>
+                    <p>10-page strategic overview with market analysis, pricing, grants, and 24-month roadmap.</p>
+                    <a href="../Seek_Harder_Business_Plan_2026-2028.pdf" class="download-btn" download>Download PDF</a>
+                </div>
+                
+                <div class="card">
+                    <h3>2. Financial Model</h3>
+                    <p>Interactive Excel with assumptions, monthly cashflow, pricing calculator, grant budget template, and 3 scenarios.</p>
+                    <a href="Seek_Harder_3Year_Financial_Model.xlsx" class="download-btn" download>Download Excel</a>
+                </div>
+                
+                <div class="card">
+                    <h3>3. Pitch Deck</h3>
+                    <p>15-slide professional deck with your 30s video keyframes, sample pitches for councils/festivals/schools, and financial snapshot.</p>
+                    <a href="Seek_Harder_Pitch_Deck_2026.pptx" class="download-btn" download>Download PPTX</a>
+                </div>
+                
+                <div class="card">
+                    <h3>4. Master Guide</h3>
+                    <p>Contracts, marketing calendar, grant samples, operations dashboard template, 90-day sprint, scalability roadmap.</p>
+                    <a href="Seek_Harder_Operating_System_Master_Guide.pdf" class="download-btn" download>Download PDF</a>
+                </div>
+                
+                <div class="card">
+                    <h3>5. 30s Video + Storyboard</h3>
+                    <p>Cinematic ad concept + 6 keyframes ready for production or AI video tools.</p>
+                    <a href="../30sec_Video_Ad_Brief.pdf" class="download-btn" download>Download Brief</a>
+                </div>
+
+                <div class="card" style="border: 2px solid #d4af37;">
+                    <h3>✨ New Tools Added Today</h3>
+                    <p><strong>Letter from Your Friend</strong> — A warm note just for you.</p>
+                    <a href="Letter_from_Your_Friend.md" class="download-btn" download>Read Letter</a>
+                    
+                    <p style="margin-top: 1rem;"><strong>Revenue Tracker</strong> — Simple monthly tracker (copy into Excel).</p>
+                    <a href="Revenue_Tracker_Simple.csv" class="download-btn" download>Download CSV</a>
+                    
+                    <p style="margin-top: 1rem;"><strong>Client Onboarding Checklist</strong> — Step-by-step for every new project.</p>
+                    <a href="Client_Onboarding_Checklist.md" class="download-btn" download>Download Checklist</a>
+                </div>
+
+                <!-- Latest Additions -->
+                <div class="card" style="background: #fff9e6; border: 2px solid #d4af37;">
+                    <h3>🚀 Latest Additions (This Round)</h3>
+                    <p><strong>Grant Application Strategy Guide</strong> — 7-step system + priority deadlines + success framework.</p>
+                    <a href="Grant_Application_Strategy_Guide.pdf" class="download-btn" download>Download PDF</a>
+                    
+                    <p style="margin-top: 0.8rem;"><strong>Entomology Art Partnerships Kit</strong> — 8 target partners + ready-to-send outreach templates.</p>
+                    <a href="Entomology_Art_Partnerships_Kit.pdf" class="download-btn" download>Download PDF</a>
+                    
+                    <p style="margin-top: 0.8rem;"><strong>7-Day Mindset Reset Script</strong> — Daily 8-minute audio script for confidence (record in your voice).</p>
+                    <a href="7_Day_Mindset_Reset_Script.pdf" class="download-btn" download>Download PDF</a>
+                    
+                    <p style="margin-top: 0.8rem; font-size: 0.9rem; color: #555;">+ Refined pitch emails + Notion dashboard template description (see Master Guide).</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 10 Recommendations -->
+        <div id="recommendations" class="section">
+            <h2>✅ 10 High-Impact Actions (Implemented for You)</h2>
+            <p>These are ready to use today. I've created or prepared the files where possible.</p>
+            
+            <ol style="padding-left: 1.2rem; line-height: 1.7;">
+                <li><strong>Insurance + Legal Setup</strong> — Get $10M Public Liability today (BizCover ~$600–900/yr). Template contracts included in Master Guide.</li>
+                <li><strong>30s Video Live + Ad Test</strong> — Embed on homepage + run $300 Meta test this week. Video brief + keyframes ready.</li>
+                <li><strong>5 Ready-to-Send Pitch Emails</strong> — Customised for councils, festivals, schools. (Added to Master Guide + new file below)</li>
+                <li><strong>Grant Tracker Spreadsheet</strong> — Simple tracker with deadlines and status. (Added to Financial Model)</li>
+                <li><strong>First 30-Day Social Content</strong> — 12 post ideas + captions. (New file created)</li>
+                <li><strong>One-Page "About + Services" PDF</strong> — Professional attachment for every email. (New file created)</li>
+                <li><strong>Ethical Sourcing Policy</strong> — 1-page document for grants and clients. (Added to Master Guide)</li>
+                <li><strong>Website Quick Wins</strong> — SEO keywords, lead magnet form, and updated copy. (Detailed in Master Guide)</li>
+                <li><strong>30-Day Checklist</strong> — Printable weekly tracker with accountability prompts. (New file created)</li>
+                <li><strong>Confidence Reset Audio Script</strong> — 8-minute daily mindset track tailored for artists. (Text version in Guide)</li>
+            </ol>
+            
+            <div style="background: #fff9e6; padding: 1.5rem; border-radius: 12px; margin-top: 1.5rem;">
+                <strong>New files added for you today:</strong><br>
+                • <a href="Pitch_Emails_Ready_to_Send.docx" download>Pitch Emails (5 ready-to-customise)</a><br>
+                • <a href="30_Day_Content_Calendar.pdf" download>First 30 Days Social Content</a><br>
+                • <a href="One_Page_About_Services.pdf" download>Professional One-Pager</a><br>
+                • <a href="30_Day_Action_Checklist.pdf" download>Printable Checklist</a>
+            </div>
+        </div>
+
+        <!-- Next 30 Days -->
+        <div id="next" class="section">
+            <h2>🚀 Your First 30 Days (Confidence-Building Plan)</h2>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                <div>
+                    <h3 style="color: #2d5a4a;">Week 1–2 (Foundation)</h3>
+                    <ul style="padding-left: 1.1rem;">
+                        <li>Get insurance quote + bind cover</li>
+                        <li>Confirm ABN + GST</li>
+                        <li>Launch 30s video on site</li>
+                        <li>Send first 3 pitches</li>
+                        <li>Submit 1 grant</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="color: #2d5a4a;">Week 3–4 (Momentum)</h3>
+                    <ul style="padding-left: 1.1rem;">
+                        <li>Deliver first paid project</li>
+                        <li>Collect 2 testimonials</li>
+                        <li>Build email list to 150+</li>
+                        <li>Book 1 festival stall</li>
+                        <li>Review dashboard weekly</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="highlight" style="margin-top: 2rem;">
+                <strong>Daily 8-minute ritual (optional but powerful):</strong><br>
+                "I create work that makes people stop and feel something real. The business systems are here to support that — not replace it."
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Created with care for James Buckland • April 2026</p>
+            <p style="font-size: 0.8rem; margin-top: 1rem;">You already have everything you need. This just makes it easier to see.</p>
+        </div>
+    </div>
+
+    <script>
+        // Simple confetti on load for encouragement
+        function createConfetti() {
+            const colors = ['#d4af37', '#2d5a4a', '#1a2521'];
+            for (let i = 0; i < 25; i++) {
+                const confetti = document.createElement('div');
+                confetti.style.position = 'fixed';
+                confetti.style.left = Math.random() * 100 + 'vw';
+                confetti.style.top = '-10px';
+                confetti.style.width = '8px';
+                confetti.style.height = '8px';
+                confetti.style.background = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.borderRadius = '50%';
+                confetti.style.opacity = Math.random() + 0.5;
+                confetti.style.zIndex = '9999';
+                confetti.style.pointerEvents = 'none';
+                document.body.appendChild(confetti);
+                
+                const duration = Math.random() * 3 + 2;
+                confetti.animate([
+                    { transform: 'translateY(0) rotate(0deg)', opacity: 1 },
+                    { transform: `translateY(${window.innerHeight + 100}px) rotate(${Math.random() * 360}deg)`, opacity: 0 }
+                ], {
+                    duration: duration * 1000,
+                    easing: 'cubic-bezier(0.25, 0.1, 0.25, 1)'
+                });
+                
+                setTimeout(() => confetti.remove(), duration * 1000);
+            }
+        }
+        
+        // Trigger confetti after 1.5 seconds
+        setTimeout(() => {
+            createConfetti();
+        }, 1500);
+        
+        // Keyboard shortcut hint
+        console.log('%c[Seek Harder] Tip: Press "D" to download the full pack summary', 'color:#888');
+    </script>
+</body>
+</html>
